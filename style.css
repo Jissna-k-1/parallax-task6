@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+.parallax{
+    height: 100vh;
+    width: 100%;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+}
+
+.parallax:nth-child(1){
+    background-image: url('https://img.pikbest.com/wp/202346/mountain-skiing-nocturnal-landscape-3d-wallpaper-featuring-dark-mountains-trees-and-starry-black-skies_9746723.jpg!sw800');
+}
+
+.parallax:nth-child(2){
+    background-image: url('https://wallpapers.com/images/hd/rainy-day-in-an-enchanted-forest-etolqzwt9m800nt3.jpg');
+}
+
+.parallax:nth-child(3){
+    background-image: url('https://c4.wallpaperflare.com/wallpaper/108/140/869/digital-digital-art-artwork-fantasy-art-drawing-hd-wallpaper-preview.jpg');
+}
+
+.parallax:nth-child(4){
+    background-image: url('https://wallpapers.com/images/hd/girl-shadow-with-swords-fuag615l2bt9wpgw.jpg');
+}
+
+.parallax:nth-child(5){
+    background-image: url('https://images4.alphacoders.com/683/thumb-1920-683957.jpg');
+}
+
+.content{
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+.content h1{
+    font-size: 4rem
+}
+
+.content p{
+font-size: 2rem;
+}
